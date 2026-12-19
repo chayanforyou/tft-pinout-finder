@@ -11,9 +11,9 @@ DC, and which controller chip is inside.
 
 | Stage | Panel | What it finds |
 |---|---|---|
-| **1. Diode map** | not powered | GND, IOVCC, VCI and the signal pads, using the ESD diodes inside the driver chip |
-| **1. LED finder** | not powered | Backlight LED+ and LED- (you confirm the glow) |
-| **2. SPI scan** | powered | CS, SCK, SDA, RST, DC, 3-wire or 4-wire mode, and the chip ID |
+| **1.&nbsp;Diode&nbsp;map** | not&nbsp;powered | GND, IOVCC, VCI and the signal pads, using the ESD diodes inside the driver chip |
+| **1.&nbsp;LED&nbsp;finder** | not&nbsp;powered | Backlight LED+ and LED- (you confirm the glow) |
+| **2.&nbsp;SPI&nbsp;scan** | powered | CS, SCK, SDA, RST, DC, 3-wire or 4-wire mode, and the chip ID |
 
 At the end it draws red, green and blue bars with the letters R, G, B under
 them, so you can see that the mapping is right.
@@ -93,7 +93,7 @@ HIT [3-wire] SCK=FPC5 SDA=FPC6 CS=FPC3 RST=FPC7 | ID=858552 PM 08->98 | cmd:OK d
 |---|---|---|
 | 14-pin FPC | ST7789V | 3-wire 9-bit SPI |
 | 15-pin FPC | ST7789V | 3-wire 9-bit SPI |
-| 16-pin FPC | GC9306 (likely) | - |
+| 16-pin FPC | GC9306 (likely) | 3-wire 9-bit SPI |
 
 ## Limits
 
